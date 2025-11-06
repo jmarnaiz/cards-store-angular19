@@ -1,0 +1,19 @@
+<!-- <pre><code>{{store.cards() | json }}</code></pre> -->
+<table>
+  <tr>
+    <th>Card name</th>
+    <th>Card type</th>
+  </tr>
+  @for (card of store.cards(); track card.id) {
+  <tr>
+    <td>{{ card.name }}</td>
+    <td>{{ card.type }}</td>
+  </tr>
+  }
+</table>
+
+<p>Current page: {{ page() }}</p>
+
+<button (click)="nextPage()">Next page</button>
+
+<pre><code>Spell cards Quantity: {{store.spellCards() }}</code></pre>
